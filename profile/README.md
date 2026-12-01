@@ -73,6 +73,15 @@ Ce référentiel constitue le pôle central de distribution technique et de docu
 * [Infrastructure Opérationnelle Telegram](https://ag.tavardt.com/fr/super-intelligence/telegram/): Canaux sécurisés de communication interne et bots d'alertes opérationnelles critiques en direct.
 * [Tunnels Conversationnels Instagram DM](https://ag.tavardt.com/fr/super-intelligence/dm-instagram/): Accueil automatisé de prospects, logique de qualification technique et prise de rendez-vous directe.
 
+### Ingénierie WordPress Corporate et Sécurisation
+* [Hub Ingénierie WordPress](https://ag.tavardt.com/fr/wordpress/): Architecture complète de production, déploiement axé sur la sécurité et haute disponibilité pour plateformes WordPress.
+* [Sécurisation WordPress et Pare-feu WAF](https://ag.tavardt.com/fr/wordpress/blindage-securite-waf/): Masquage de l'IP d'origine, désactivation XML-RPC, règles OWASP Core Rule Set et protection zero-trust de wp-admin.
+* [Développement WordPress Sur Mesure et Gutenberg](https://ag.tavardt.com/fr/wordpress/developpement-sur-mesure/): Architecture propre PHP 8.3+ et blocs natifs Gutenberg sans constructeurs lourds pour des Core Web Vitals supérieurs à 95.
+* [Maintenance Mensuelle WordPress et Support 24/7](https://ag.tavardt.com/fr/wordpress/maintenance-mensuelle-support/): Mises à jour isolées en staging avant production, sauvegardes quotidiennes chiffrées hors site et supervision sous SLA.
+* [Migration Cloud WordPress et Serveur VPS](https://ag.tavardt.com/fr/wordpress/migration-cloud-vps/): Migration sans interruption vers des instances Cloud VPS NVMe avec Redis Object Cache et continuité totale DNS/e-mails.
+* [Optimisation Vitesse WordPress et LiteSpeed](https://ag.tavardt.com/fr/wordpress/optimisation-vitesse-litespeed/): Configuration OpenLiteSpeed/LiteSpeed Cache + ESI, QUIC/HTTP3, nettoyage de base de données et TTFB inférieur à 200ms.
+* [Restauration Site WordPress Piraté](https://ag.tavardt.com/fr/wordpress/recuperation-site-pirate/): Isolement forensique immédiat, vérification SHA-256 du Core/extensions, éradication des backdoors et levée des alertes Google Search Console.
+
 ---
 
 ## 3. Outils Propriétaires de Diagnostic Technique
