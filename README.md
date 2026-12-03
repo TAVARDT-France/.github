@@ -1,4 +1,4 @@
-<p align="center">
+﻿<p align="center">
   <a href="https://ag.tavardt.com/fr/">
     <img src="https://ag.tavardt.com/img/tavardt-banner.png" alt="TAVARDT" width="1024" />
   </a>
@@ -36,6 +36,15 @@ Ce référentiel constitue le pôle central de distribution technique et de docu
 * [Durcissement et Correction de Failles PHP sur Serveur](https://ag.tavardt.com/fr/cybersecurite/correction-faille-php-serveur/): Assainissement du code legacy, neutralisation des injections SQL et durcissement des configurations PHP-FPM.
 * [Protection des Certificats Numériques eMudhra](https://ag.tavardt.com/fr/cybersecurite/compromission-certificats-emudhra/): Audit du cycle de vie des clés cryptographiques, révocation des tokens compromis et réalignement avec les autorités de certification reconnues.
 
+### Ingénierie Cloudflare et Sécurité Edge
+* [Hub Ingénierie Cloudflare](https://ag.tavardt.com/fr/cloudflare/): Architecture complète en périphérie, réduction globale de latence et gouvernance de pare-feu applicatif (WAF).
+* [Migration DNS sans Interruption et WAF](https://ag.tavardt.com/fr/cloudflare/migration-dns-waf/): Transition des serveurs de noms avec parité BIND, TLS 1.3 Full (Strict), règles OWASP personnalisées et DNSSEC.
+* [Optimisation Cache Edge et Tiered Cache](https://ag.tavardt.com/fr/cloudflare/optimisation-cache-edge/): Topologie Tiered Cache pour un taux de cache >85 %, Cache Reserve sur R2 et TTFB inférieur à 150ms.
+* [Sécurité Zero Trust et Tunnels Cloudflare](https://ag.tavardt.com/fr/cloudflare/acces-zero-trust/): Remplacement des VPN lents par Cloudflare Access, tunnels chiffrés cloudflared, SSO/MFA et contrôle de posture.
+* [Ingénierie Cloudflare Workers et Serverless](https://ag.tavardt.com/fr/cloudflare/ingenierie-workers/): Microservices V8 Isolates sans démarrage à froid, routage Geo/ASN, Workers KV, D1 et Durable Objects.
+* [GTM Server-Side sur Cloudflare Workers](https://ag.tavardt.com/fr/cloudflare/gtm-server-side/): Marquage 100 % first-party sous sous-domaine apex, cookies HTTPOnly et intégration Meta CAPI / Google Ads S2S.
+* [Bouclier Anti-DDoS WordPress et LiteSpeed](https://ag.tavardt.com/fr/cloudflare/wordpress-litespeed-ddos/): Masquage de l'IP d'origine, blocage xmlrpc.php, défense brute-force wp-login et mitigation HTTP Flood L7.
+
 ### Ingénierie Web et Architecture Cloud
 * [Développement Web sur Mesure](https://ag.tavardt.com/fr/conception-web/developpement-web/): Applications web épurées sans surcharges, à rendu statique et calcul en bordure de réseau pour des temps de réponse inférieurs à la seconde.
 * [Design Responsive et Performance Mobile](https://ag.tavardt.com/fr/conception-web/design-responsive/): Interfaces fluides adaptées à toutes les résolutions tactiles, conçues pour éliminer les décalages visuels et la latence sur mobile.
@@ -43,6 +52,15 @@ Ce référentiel constitue le pôle central de distribution technique et de docu
 * [Design UX et UI Corporatif](https://ag.tavardt.com/fr/conception-web/design-ux-ui/): Parcours ergonomiques orientés conversion, contrastes conformes aux standards d'accessibilité (WCAG 2.1 AA) et micro-interactions soignées.
 * [Stratégie de Contenu et Architecture Sémantique](https://ag.tavardt.com/fr/conception-web/strategie-de-contenu/): Taxonomie technique approfondie, récits d'autorité sectorielle et modélisation de données conformes aux spécifications Schema.org.
 * [Maintenance Continue et Support Edge](https://ag.tavardt.com/fr/conception-web/maintenance-support/): Surveillance de disponibilité sous accords de niveau de service (SLA), déploiement proactif de correctifs de sécurité et télémétrie de performance.
+
+### Ingénierie WordPress Corporate et Sécurisation
+* [Hub Ingénierie WordPress](https://ag.tavardt.com/fr/wordpress/): Architecture complète de production, déploiement axé sur la sécurité et haute disponibilité pour plateformes WordPress.
+* [Sécurisation WordPress et Pare-feu WAF](https://ag.tavardt.com/fr/wordpress/blindage-securite-waf/): Masquage de l'IP d'origine, désactivation XML-RPC, règles OWASP Core Rule Set et protection zero-trust de wp-admin.
+* [Développement WordPress Sur Mesure et Gutenberg](https://ag.tavardt.com/fr/wordpress/developpement-sur-mesure/): Architecture propre PHP 8.3+ et blocs natifs Gutenberg sans constructeurs lourds pour des Core Web Vitals supérieurs à 95.
+* [Maintenance Mensuelle WordPress et Support 24/7](https://ag.tavardt.com/fr/wordpress/maintenance-mensuelle-support/): Mises à jour isolées en staging avant production, sauvegardes quotidiennes chiffrées hors site et supervision sous SLA.
+* [Migration Cloud WordPress et Serveur VPS](https://ag.tavardt.com/fr/wordpress/migration-cloud-vps/): Migration sans interruption vers des instances Cloud VPS NVMe avec Redis Object Cache et continuité totale DNS/e-mails.
+* [Optimisation Vitesse WordPress et LiteSpeed](https://ag.tavardt.com/fr/wordpress/optimisation-vitesse-litespeed/): Configuration OpenLiteSpeed/LiteSpeed Cache + ESI, QUIC/HTTP3, nettoyage de base de données et TTFB inférieur à 200ms.
+* [Restauration Site WordPress Piraté](https://ag.tavardt.com/fr/wordpress/recuperation-site-pirate/): Isolement forensique immédiat, vérification SHA-256 du Core/extensions, éradication des backdoors et levée des alertes Google Search Console.
 
 ### Publicité Digitale et Architecture d'Acquisition
 * [Audit et Conseil en Publicité Digitale](https://ag.tavardt.com/fr/paid-media/audit-conseil/): Audit forensique des dépenses publicitaires, analyse des mécaniques d'enchères, détection des déperditions d'entonnoirs et modèles d'attribution.
@@ -73,7 +91,12 @@ Ce référentiel constitue le pôle central de distribution technique et de docu
 * [Infrastructure Opérationnelle Telegram](https://ag.tavardt.com/fr/super-intelligence/telegram/): Canaux sécurisés de communication interne et bots d'alertes opérationnelles critiques en direct.
 * [Tunnels Conversationnels Instagram DM](https://ag.tavardt.com/fr/super-intelligence/dm-instagram/): Accueil automatisé de prospects, logique de qualification technique et prise de rendez-vous directe.
 
+<<<<<<< HEAD
 ***
+=======
+
+---
+>>>>>>> 6d58a2b (docs(readme): add Corporate WordPress Engineering services and regional links)
 
 ## 3. Outils Propriétaires de Diagnostic Technique
 
@@ -118,7 +141,7 @@ Toutes les infrastructures et solutions déployées au sein du périmètre opér
 * Portail Corporatif : [https://ag.tavardt.com/fr/](https://ag.tavardt.com/fr/)
 * Suite d'Outils Techniques : [https://tools.tavardt.com/fr/](https://tools.tavardt.com/fr/)
 * Courrier Électronique Institutionnel : [contact@tavardt.com](mailto:contact@tavardt.com)
-* Canal d'Assistance Directe : [Échange Direct avec Sofia (WhatsApp)](https://wa.me/5584987721775?text=Bonjour%20Sofia,%20je%20vous%20contacte%20via%20l'organisation%20GitHub%20de%20TAVARDT%20France%20pour%20entrer%20en%20contact.)
+* Canal d'Assistance Directe : [Consultation Technique Directe avec Sofia (WhatsApp)](https://wa.me/5584987721775?text=Bonjour%20Sofia,%20je%20vous%20contacte%20via%20l'organisation%20GitHub%20de%20TAVARDT%20France%20pour%20une%20consultation%20technique.)
 
 ***
 
