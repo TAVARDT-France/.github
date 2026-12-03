@@ -91,12 +91,7 @@ Ce référentiel constitue le pôle central de distribution technique et de docu
 * [Infrastructure Opérationnelle Telegram](https://ag.tavardt.com/fr/super-intelligence/telegram/): Canaux sécurisés de communication interne et bots d'alertes opérationnelles critiques en direct.
 * [Tunnels Conversationnels Instagram DM](https://ag.tavardt.com/fr/super-intelligence/dm-instagram/): Accueil automatisé de prospects, logique de qualification technique et prise de rendez-vous directe.
 
-<<<<<<< HEAD
 ***
-=======
-
----
->>>>>>> 6d58a2b (docs(readme): add Corporate WordPress Engineering services and regional links)
 
 ## 3. Outils Propriétaires de Diagnostic Technique
 
